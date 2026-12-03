@@ -70,7 +70,7 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 
 #### 6. Docker Image Bloat & Slow Cloud Rebuilds
 - ****Issue:** Copying `node_modules`, build caches, local environment files, or large artifact directories into the Docker build context slowed Hugging Face Spaces rebuilds and risked layer bloat.
-- **Solution:** Configured `.dockerignore` to exclude `.git`, `node_modules`, `dist`, and local `.env` files, and structured `Dockerfile` layers to install dependencies before copying application source code for optimal build caching.
+- ****Solution:** Configured `.dockerignore` to exclude `.git`, `node_modules`, `dist`, and local `.env` files, and structured `Dockerfile` layers to install dependencies before copying application source code for optimal build caching.
 
 ---
 
