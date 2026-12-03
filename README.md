@@ -78,7 +78,7 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 - ****Language Breakdown:** TypeScript (`89.9%`), JavaScript (`9.3%`), HTML/CSS/Docker (`0.8%`)
 - **AI Engine:** Google Gemini (`GEMINI_API_KEY` via `@google/genai`)
 - ****Frontend:** React, Vite, Tailwind CSS
-- **Integrations:** GitHub REST API v3 (PRs, Commits, Diffs, Review Comments)
+- ***8Integrations:** GitHub REST API v3 (PRs, Commits, Diffs, Review Comments)
 - **Deployment:** Docker (`sdk: docker`), Hugging Face Spaces (`app_port: 7860`)
 
 ---
