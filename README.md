@@ -9,7 +9,7 @@ pinned: false
 
 #### OctoAgent AI — Autonomous Multi-Agent GitHub Code Reviewer ####
 
-****OctoAgent AI**** is an autonomous, production-grade multi-agent code review platform for GitHub Pull Requests, Commits, and single files, powered by **Gemini 3.8 Flash**, **TypeScript (89.9%)**, **Node.js**, **React + Vite**, and **Docker**.
+****OctoAgent AI**** is an autonomous, production-grade multi-agent code review platform for GitHub Pull Requests, Commits, and single files, powered by **Gemini 3.8 Flash**, ****TypeScript (89.9%)**, **Node.js**, **React + Vite**, and **Docker**.
 
 It orchestrates a specialized 4-agent engineering swarm to audit security vulnerabilities, runtime performance bottlenecks, code maintainability, and automated test coverage — with **1-click GitHub inline suggestion patches** and an interactive **Remediation Chat**.
 
