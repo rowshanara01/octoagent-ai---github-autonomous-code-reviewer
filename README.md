@@ -115,7 +115,7 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 2. **Configure environment variables:**
    Copy `.env.example` to `.env` and add your `GEMINI_API_KEY`.
 
-3. **Install dependencies & run locally:**
+3. ****Install dependencies & run locally:****
    `npm install && npm run dev` (or `bun install && bun run dev`)
 
 4. **Build for production:**
