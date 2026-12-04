@@ -79,7 +79,7 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 - ****AI Engine:**** Google Gemini (`GEMINI_API_KEY` via `@google/genai`) ****
 - ****Frontend:** React, Vite, Tailwind CSS
 - ****Integrations:**** GitHub REST API v3 (PRs, Commits, Diffs, Review Comments) ****
-- ****Deployment:** Docker (`sdk: docker`), Hugging Face Spaces (`app_port: 7860`)
+- ****Deployment:** Docker (`sdk: docker`), Hugging Face Spaces (`app_port: 7860`) ****
 
 ---
 
