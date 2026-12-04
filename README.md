@@ -42,7 +42,7 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 - ****GitHub PR, Commit & File Integration:** Inspects both public and private GitHub repositories, branches, pull requests, and individual source files.
 - ****1-Click GitHub Inline Comments & Patch Suggestions:** Publishes formal review verdicts (`APPROVE`, `REQUEST_CHANGES`, `COMMENT`) and inline GitHub suggestion blocks directly onto the PR diff.
 - ****88Automated Test Suite Generation:** Synthesizes runnable unit and integration tests tailored to your stack (Vitest, Jest, or PyTest). ****
-- ****Interactive Remediation Chat:** Ask follow-up questions to the Review Lead and request instant refactored code patches for any flagged issue.
+- ****Interactive Remediation Chat:** Ask follow-up questions to the Review Lead and request instant refactored code patches for any flagged issue. ****
 
 ---
 
