@@ -112,7 +112,7 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 1. ****Clone the repository:**
    `git clone https://github.com/rowshanara01/octoagent-ai---github-autonomous-code-reviewer.git`
 
-2. ****Configure environment variables:**
+2. ****Configure environment variables:****
    Copy `.env.example` to `.env` and add your `GEMINI_API_KEY`.
 
 3. ****Install dependencies & run locally:****
