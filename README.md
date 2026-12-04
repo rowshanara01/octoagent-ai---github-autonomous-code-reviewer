@@ -118,6 +118,6 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 3. ****Install dependencies & run locally:****
    `npm install && npm run dev` (or `bun install && bun run dev`)
 
-4. ****Build for production:**
+4. ****Build for production:****
 
 
