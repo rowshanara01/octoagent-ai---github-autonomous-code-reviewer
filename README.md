@@ -99,7 +99,7 @@ It orchestrates a specialized 4-agent engineering swarm to audit security vulner
 ---
 
 #### Hugging Face Spaces Deployment Configuration ####
-- ****SDK:**** `docker`
+- ****SDK:**** `docker` ****
 - ****Port:**** `7860`
 - ****Environment Variables Required:**
   - `GEMINI_API_KEY`: Your Google Gemini API Key (Configure in **Settings -> Variables and secrets -> Secrets** on Hugging Face Spaces).
